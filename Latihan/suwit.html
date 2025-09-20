@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Game Suit Keren</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Animasi klik */
+    .choice-btn:active {
+      transform: scale(0.9);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center bg-gradient-to-br from-purple-500 via-pink-500 to-yellow-400">
+
+  <div class="bg-white/20 backdrop-blur-lg p-8 rounded-3xl shadow-2xl w-[400px] text-center border border-white/30">
+    <h1 class="text-3xl font-extrabold text-white drop-shadow mb-6">🐘🧍🐜 Game Suit</h1>
+
+    <!-- Scoreboard -->
+    <div class="flex justify-between items-center bg-white/30 rounded-xl py-3 px-5 mb-6">
+      <div class="text-white font-bold">
+        Player: <span id="playerScore">0</span>
+      </div>
+      <div class="text-white font-bold">
+        Komputer: <span id="computerScore">0</span>
+      </div>
+    </div>
+
+    <!-- Pilihan player -->
+    <div class="grid grid-cols-3 gap-4 mb-6">
+      <button class="choice-btn px-4 py-3 rounded-2xl bg-gradient-to-r from-blue-500 to-indigo-500 text-white font-semibold hover:scale-105 transition-all" data-choice="Gajah">
+        🐘<br>Gajah
+      </button>
+      <button class="choice-btn px-4 py-3 rounded-2xl bg-gradient-to-r from-green-500 to-emerald-500 text-white font-semibold hover:scale-105 transition-all" data-choice="Orang">
+        🧍<br>Orang
+      </button>
+      <button class="choice-btn px-4 py-3 rounded-2xl bg-gradient-to-r from-red-500 to-pink-500 text-white font-semibold hover:scale-105 transition-all" data-choice="Semut">
+        🐜<br>Semut
+      </button>
+    </div>
+
+    <!-- Hasil -->
+    <div id="result" class="text-xl font-bold text-white bg-white/30 rounded-2xl py-4 px-6">
+      Pilih salah satu untuk mulai bermain!
+    </div>
+  </div>
+  <script src="suwit3.js"></script>
+</body>
+</html>
